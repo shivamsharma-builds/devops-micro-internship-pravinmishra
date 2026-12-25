@@ -29,7 +29,7 @@ Create the required folders and files for the Ansible project.
 
 ## Evidence
 
-### Screenshot 1 — Terminal or VS Code showing the complete `static-web` project structure
+#### Screenshot 1 — Terminal or VS Code showing the complete `static-web` project structure
 
 ![static web proj structure](screenshots/staticweb-struc.png)
 
@@ -43,7 +43,7 @@ Add both Ubuntu servers to the Ansible inventory.
 
 ## Evidence
 
-### Screenshot 2 — Output of `ansible-inventory -i inventory.ini --graph` showing `web1` and `web2`
+#### Screenshot 2 — Output of `ansible-inventory -i inventory.ini --graph` showing `web1` and `web2`
 
 ![web1 and web2](screenshots/web1-2-ans.png)
 
@@ -74,7 +74,7 @@ Confirm that the Ansible controller can connect to both servers.
 
 ## Evidence
 
-### Screenshot 3 — Ansible ping output showing `SUCCESS` and `pong` for both servers
+#### Screenshot 3 — Ansible ping output showing `SUCCESS` and `pong` for both servers
 
 ![SUCCESS Output](screenshots/ping-web.png)
 
@@ -88,7 +88,7 @@ Download `index.html` to the Ansible controller and personalize the website with
 
 ## Evidence
 
-### Screenshot 4 — Edited `files/index.html` showing the footer line with your full name
+#### Screenshot 4 — Edited `files/index.html` showing the footer line with your full name
 
 ![html footer fullname](html-footer.png)
 
@@ -177,7 +177,7 @@ Check the playbook for YAML or Ansible syntax errors before running it.
 
 ## Evidence
 
-### Screenshot 5 — Successful syntax-check output showing `playbook: site.yml`
+#### Screenshot 5 — Successful syntax-check output showing `playbook: site.yml`
 
 ![playbook: site.yml](screenshots/site-yml.png)
 
@@ -191,7 +191,7 @@ Install Nginx, deploy the website, and verify both servers in one playbook run.
 
 ## Evidence
 
-### Screenshot 6 — Play 3 verification showing HTTP `200` for both servers
+#### Screenshot 6 — Play 3 verification showing HTTP `200` for both servers
 
 ![verification](screenshots/verificatn-1.png)
 ![verification](screenshots/verificatn-2.png)
@@ -200,7 +200,7 @@ Install Nginx, deploy the website, and verify both servers in one playbook run.
 
 ---
 
-### Screenshot 7 — Final play recap showing `unreachable=0` and `failed=0` for `web1`, `web2`, and `localhost`
+#### Screenshot 7 — Final play recap showing `unreachable=0` and `failed=0` for `web1`, `web2`, and `localhost`
 
 ![verification](screenshots/verificatn-4.png)
 
@@ -215,7 +215,7 @@ Run the playbook again and confirm that it does not make unnecessary changes.
 
 ## Evidence
 
-### Screenshot 8 — Second playbook run showing the play recap with `changed=0`, `unreachable=0`, and `failed=0` for both web servers
+#### Screenshot 8 — Second playbook run showing the play recap with `changed=0`, `unreachable=0`, and `failed=0` for both web servers
 
 
 ![second playbook](screenshots/2ndveri-1.png)
@@ -234,19 +234,19 @@ Confirm that the static website is accessible from both public IP addresses.
 
 ## Evidence
 
-### Screenshot 9 — `curl -I` output showing HTTP `200 OK` from both servers
+#### Screenshot 9 — `curl -I` output showing HTTP `200 OK` from both servers
 
 ![200 ok](screenshots/output-200-ans.png)
 
 ---
 
-### Screenshot 10 — Browser showing the website from Server 1 with the public IP and your full name visible
+#### Screenshot 10 — Browser showing the website from Server 1 with the public IP and your full name visible
 
 ![browser](screenshots/ist-browser.png)
 
 ---
 
-### Screenshot 11 — Browser showing the website from Server 2 with the public IP and your full name visible
+#### Screenshot 11 — Browser showing the website from Server 2 with the public IP and your full name visible
 
 ![browser](screenshots/2nd-browser.png)
 
@@ -316,7 +316,7 @@ Paste your LinkedIn post URL here:
 
 ---
 
-### Screenshot — Published LinkedIn post
+#### Screenshot — Published LinkedIn post
 
 ![alt text](wk9-post3-1.png)
 
@@ -366,10 +366,10 @@ It verifies end-to-end network reachability and web server status. The uri modul
 
 Confirm that the following files are included in your assignment folder:
 
-- [ ] `inventory.ini`
-- [ ] `site.yml`
-- [ ] `files/index.html`
-- [ ] `README.md`
+- [✅] `inventory.ini`
+- [✅] `site.yml`
+- [✅] `files/index.html`
+- [✅] `README.md`
 
 ---
 
@@ -387,33 +387,33 @@ Confirm that the following files are included in your assignment folder:
 
 # Completion Checklist
 
-- [ ] Task 1: `static-web` folder structure is complete
-- [ ] Task 2: Both servers are listed under the `[web]` group in `inventory.ini`
-- [ ] Task 2: Inventory graph shows `web1` and `web2`
-- [ ] Task 3: Ansible ping returns `SUCCESS` and `pong` for both servers
-- [ ] Task 4: `files/index.html` contains your full name
-- [ ] Task 5: `site.yml` contains three separate plays
-- [ ] Task 5: Play 1 installs, starts, and enables Nginx
-- [ ] Task 5: Play 2 deploys `index.html` using the `copy` module
-- [ ] Task 5: Nginx reload handler is included
-- [ ] Task 5: Play 3 verifies both web servers from the controller
-- [ ] Task 6: Playbook syntax check passes
-- [ ] Task 7: First playbook run completes with `unreachable=0` and `failed=0`
-- [ ] Task 7: URI verification returns HTTP `200` for both servers
-- [ ] Task 8: Second playbook run demonstrates idempotency
-- [ ] Task 8: Second run shows `changed=0` for both web servers
-- [ ] Task 9: Both `curl -I` commands return HTTP `200 OK`
-- [ ] Task 9: Website loads from Server 1
-- [ ] Task 9: Website loads from Server 2
-- [ ] Task 9: Full name is visible on both deployed websites
-- [ ] Task 10: `README.md` contains all required explanations
-- [ ] Screenshots 1–11 are included
-- [ ] `inventory.ini`, `site.yml`, and `README.md` are pasted as editable text
-- [ ] Both website URLs are included
-- [ ] Assignment questions are answered
-- [ ] LinkedIn post published
-- [ ] LinkedIn post URL added
-- [ ] No sensitive information is exposed
+- [✅] Task 1: `static-web` folder structure is complete
+- [✅] Task 2: Both servers are listed under the `[web]` group in `inventory.ini`
+- [✅] Task 2: Inventory graph shows `web1` and `web2`
+- [✅] Task 3: Ansible ping returns `SUCCESS` and `pong` for both servers
+- [✅] Task 4: `files/index.html` contains your full name
+- [✅] Task 5: `site.yml` contains three separate plays
+- [✅] Task 5: Play 1 installs, starts, and enables Nginx
+- [✅] Task 5: Play 2 deploys `index.html` using the `copy` module
+- [✅] Task 5: Nginx reload handler is included
+- [✅] Task 5: Play 3 verifies both web servers from the controller
+- [✅] Task 6: Playbook syntax check passes
+- [✅] Task 7: First playbook run completes with `unreachable=0` and `failed=0`
+- [✅] Task 7: URI verification returns HTTP `200` for both servers
+- [✅] Task 8: Second playbook run demonstrates idempotency
+- [✅] Task 8: Second run shows `changed=0` for both web servers
+- [✅] Task 9: Both `curl -I` commands return HTTP `200 OK`
+- [✅] Task 9: Website loads from Server 1
+- [✅] Task 9: Website loads from Server 2
+- [✅] Task 9: Full name is visible on both deployed websites
+- [✅] Task 10: `README.md` contains all required explanations
+- [✅] Screenshots 1–11 are included
+- [✅] `inventory.ini`, `site.yml`, and `README.md` are pasted as editable text
+- [✅] Both website URLs are included
+- [✅] Assignment questions are answered
+- [✅] LinkedIn post published
+- [✅] LinkedIn post URL added
+- [✅] No sensitive information is exposed
 
 ---
 
