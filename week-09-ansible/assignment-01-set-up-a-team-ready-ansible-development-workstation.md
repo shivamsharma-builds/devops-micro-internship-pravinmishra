@@ -143,6 +143,7 @@ Document the completed Ansible workstation setup and create a reusable checklist
 #### Screenshot 11 — Terminal showing the final `ansible-onboarding` project structure
 
 ![Ansible onboarding](final-ansible-onboarding.png)
+
 ---
 
 #### Screenshot 12 — VS Code Markdown preview showing your full name, project summary, and part of the “New Machine? Do This” checklist
