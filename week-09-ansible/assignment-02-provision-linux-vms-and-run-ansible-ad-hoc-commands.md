@@ -220,7 +220,7 @@ Executed Ansible ad-hoc commands across target inventory tiers to validate conne
 
 Paste your LinkedIn post URL here:
 
-`https://lnkd.in/p/eZvbGmYd`
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-terraform-share-7542212817010122752-YKi-/`
 
 ---
 
