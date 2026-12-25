@@ -204,6 +204,7 @@ Install Nginx, deploy the website, and verify both servers in one playbook run.
 
 ![verification](screenshots/verificatn-4.png)
 
+
 ---
 
 # Task 8 — Verify Idempotency
@@ -216,10 +217,13 @@ Run the playbook again and confirm that it does not make unnecessary changes.
 
 ### Screenshot 8 — Second playbook run showing the play recap with `changed=0`, `unreachable=0`, and `failed=0` for both web servers
 
+
 ![second playbook](screenshots/2ndveri-1.png)
 ![second playbook](screenshots/2ndveri-2.png)
 ![second playbook](screenshots/2ndveri-3.png)
 ![second playbook](screenshots/2ndveri-4.png)
+
+
 ---
 
 # Task 9 — Test Both Websites Manually
