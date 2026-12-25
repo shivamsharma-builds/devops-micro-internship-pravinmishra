@@ -77,6 +77,7 @@ Do not configure both providers for this assignment.
 ### Notes
 
 Defined the infrastructure modular Terraform configuration for a three-VM fleet (web1, app1, db1) on AWS. Leveraged the for_each meta-argument across a role map to provision identical Ubuntu 22.04 LTS instances cleanly without repeating resource blocks, attaching the ED25519 public SSH key from Assignment 01. Hardened network security by restricting inbound SSH (port 22) strictly to the controller's /32 public IP CIDR, while configuring HTTP (port 80) access for the public-facing web tier.
+
 ---
 
 # Task 3 — Provision the Infrastructure with Terraform
@@ -108,6 +109,7 @@ Initialize and validate the Terraform configuration, review the execution plan, 
 ### Notes
 
 Initialized the AWS provider, confirmed syntax integrity via terraform validate, and executed terraform apply to provision all 10 network and compute resources. Diagnosed and resolved a regional VpcLimitExceeded error by cleaning up stale VPCs in us-east-1, successfully spinning up the custom VPC, public subnet, internet gateway, route table, security group, and three active EC2 instances while exporting structured public and private IP map outputs for inventory consumption.
+
 ---
 
 # Task 4 — Verify SSH Key-Based Access
