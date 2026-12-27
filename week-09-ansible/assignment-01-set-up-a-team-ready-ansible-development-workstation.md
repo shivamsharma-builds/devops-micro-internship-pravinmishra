@@ -142,7 +142,7 @@ Document the completed Ansible workstation setup and create a reusable checklist
 
 #### Screenshot 11 — Terminal showing the final `ansible-onboarding` project structure
 
-![Ansible onboarding](final-ansible-onboarding.png)
+![Ansible onboarding](screenshots//final-ansible-onboarding.png)
 
 ---
 
