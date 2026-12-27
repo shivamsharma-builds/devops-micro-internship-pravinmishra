@@ -312,13 +312,13 @@ The ansible.builtin.copy module allows the controller to act as the single sourc
 
 Paste your LinkedIn post URL here:
 
-`https://www.linkedin.com/posts/henrietta-ogochukwu-onyeabor_devops-aws-ansible-activity-7503934796931219456-s6Pp?utm_source=share&utm_medium=member_desktop&rcm=ACoAACLZGVcB6FzOlcovzi-lUsceaYDsGRsJUSU`
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-aws-share-7542947914839486464-BqLf`
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-![alt text](wk9-post3-1.png)
+![alt text](screenshots/wk9-post3-1.png)
 
 ---
 
