@@ -570,13 +570,13 @@ After the playbook completed, external HTTP requests initially returned an Nginx
 
 Paste your LinkedIn post URL here:
 
-`https://www.linkedin.com/posts/henrietta-ogochukwu-onyeabor_devops-terraform-aws-activity-7504811506455306240-T4Lu?utm_source=share&utm_medium=member_desktop&rcm=ACoAACLZGVcB6FzOlcovzi-lUsceaYDsGRsJUSU`
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-aws-share-7542947914839486464-BqLf`
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-![Linkedin post](screenshots/post-wk-9l.png)
+![Linkedin post](screenshots/wk9-post3-1.png)
 
 ---
 

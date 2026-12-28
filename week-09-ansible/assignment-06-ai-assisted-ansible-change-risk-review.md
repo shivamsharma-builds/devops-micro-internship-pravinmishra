@@ -445,13 +445,13 @@ If an AI agent has write or apply permissions, hallucinated parameters, misident
 
 Paste your LinkedIn post URL here:
 
-`https://www.linkedin.com/posts/henrietta-ogochukwu-onyeabor_devops-ansible-automation-activity-7505139571806887936-rnyb?utm_source=share&utm_medium=member_desktop&rcm=ACoAACLZGVcB6FzOlcovzi-lUsceaYDsGRsJUSU`
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-terraform-share-7542212817010122752-YKi-/`
 
 ---
 
 #### Screenshot — Published LinkedIn post
 
-![Linkedin post](screenshots/wk9-ass5p.png)
+![Linkedin post](screenshots/linkedist-wk9-2.png)
 
 ---
 

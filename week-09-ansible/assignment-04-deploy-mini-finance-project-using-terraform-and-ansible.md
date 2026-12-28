@@ -94,7 +94,7 @@ Confirm that the Ansible controller can connect to the Terraform-provisioned Azu
 
 #### Screenshot 6 — Passwordless SSH command and the returned `mini-finance` hostname
 
-![ssh command with hostname](ssh-ans.png)
+![ssh command with hostname](screenshots/ssh-ans.png)
 
 ---
 
@@ -388,7 +388,7 @@ The automation is structured across three distinct plays in `site.yml`:
 
 #### Screenshot 15 — Published LinkedIn post showing the text and at least one deployment screenshot
 
-![linkedin post](screenshots/post-ass4-wk9.png)
+![linkedin post](screenshots/wk9-post3-1.png)
 
 ---
 
@@ -396,7 +396,7 @@ The automation is structured across three distinct plays in `site.yml`:
 
 Paste your LinkedIn post URL here:
 
-`https://lnkd.in/p/eJiDc4VY`
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-aws-share-7542947914839486464-BqLf`
 
 ---
 

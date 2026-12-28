@@ -90,7 +90,7 @@ Download `index.html` to the Ansible controller and personalize the website with
 
 #### Screenshot 4 — Edited `files/index.html` showing the footer line with your full name
 
-![html footer fullname](html-footer.png)
+![html footer fullname](screenshots/html-footer.png)
 
 ---
 
