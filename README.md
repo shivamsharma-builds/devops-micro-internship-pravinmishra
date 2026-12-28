@@ -151,7 +151,7 @@ Week 01 → Success Mindset
 | 07 | Azure Cloud | ✅ completed | ✅ Solved | [Linkedin post](https://www.linkedin.com/posts/shivamsharma-builds_microsoftazure-azurecloud-devops-share-7523008088753336320-QWCm) | [Blog post](https://medium.com/@shivamsharma123jmt/my-azure-devops-journey-7-hands-on-projects-completed-from-cloud-fundamentals-to-ai-powered-55b9ab966ee6) |
 | 08 | Terraform | ✅ completed | ✅ Solved | [Linkedin post](https://www.linkedin.com/posts/shivamsharma-builds_dmibypravinmishra-devops-terraform-share-7523994023133388800-L4QO) | [Blog post](https://medium.com/@shivamsharma123jmt/from-clicking-consoles-to-agentic-infrastructure-my-terraform-journey-through-dmi-cohort-3-debc581ad029) |
 | 09 | Ansible | ✅ completed | ✅ Solved | [Linkedin post](https://www.linkedin.com/posts/shivamsharma-builds_devops-ansible-terraform-share-7542212817010122752-YKi-/) | [Blog post](https://medium.com/@shivamsharma123jmt/week-09-of-my-devops-micro-internship-mastering-ansible-automation-terraform-integration-0ae1bf3bc413) |
-| 10 | Azure DevOps (CI/CD) | ⬜ Not Started | ⏳ Pending | [Linkedin post]() | [Blog post]() |
+| 10 | Azure DevOps (CI/CD) | 🔄 In Progress | ⏳ Pending | [Linkedin post](https://www.linkedin.com/posts/shivamsharma-builds_devops-azuredevops-azurepipelines-share-7543309266930286593-5aW_/) | [Blog post](https://medium.com/@shivamsharma123jmt/from-self-hosted-agents-to-agentic-failure-triage-my-journey-through-the-dmi-agentic-ai-track-f7335460d5a8) |
 | 11 | Docker | ⬜ Not Started | ⏳ Pending | [Linkedin post]() | [Blog post]() |
 | 12 | Kubernetes | ⬜ Not Started | ⏳ Pending | [Linkedin post]() | [Blog post]() |
 | 13 | Final Project | ⬜ Not Started | ⏳ Pending | [Linkedin post]() | [Blog post]() |
