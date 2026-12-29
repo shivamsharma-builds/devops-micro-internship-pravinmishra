@@ -36,7 +36,7 @@ Add a screenshot of Azure Repos showing:
 * Project files
 * `index.html`
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2.Task1.ss1.png)
 
 ---
 
@@ -65,7 +65,7 @@ Add a screenshot of the saved SSH Service Connection **Overview** page showing:
 * Service Connection name
 * SSH connection type
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2.Task3.ss2.png)
 
 > Do not expose a password, SSH private key, passphrase, or another credential.
 
@@ -91,7 +91,7 @@ Add a screenshot of `azure-pipelines.yml` open in the Azure Repos editor showing
 * `CopyFilesOverSSH@0` task
 * `SSH@0` verification task
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2.Task4.ss3.png)
 
 > Ensure that no password, SSH private key, PAT, or AWS credential is visible.
 
@@ -115,7 +115,9 @@ Add a screenshot of the successful pipeline run and log summary showing:
 * Remote-verification step completed
 * Your Full Name visible in the pipeline output
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2.Task5.ss4.png)
+
+[Screenshot](screenshots/Ass2.Task5.ss4i.png)
 
 ---
 
@@ -136,7 +138,7 @@ Add a browser screenshot showing:
 * Your Full Name
 * Updated website content after the automatic deployment
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2.Task6.ss5.png)
 
 ## Final Website URL
 
@@ -144,7 +146,7 @@ Add your screenshot here.
 
 Replace the placeholder with your actual website URL:
 
-[Paste your final website URL here]
+http://13.49.23.169/
 
 ---
 
@@ -152,7 +154,8 @@ Replace the placeholder with your actual website URL:
 
 Write a short summary of the completed CI/CD workflow.
 
-[Write your summary here.]
+I successfully implemented an automated CI/CD workflow using Azure DevOps and a self-hosted Ubuntu agent to deploy a static website to an AWS EC2 instance. The workflow uses Azure Repos for source control, an SSH service connection for secure deployment, and Nginx to serve the website. I verified the deployment through the EC2 public IP and confirmed that a new commit automatically triggered the pipeline and updated the website successfully.
+
 
 ---
 
@@ -167,11 +170,11 @@ Add a screenshot of your LinkedIn post containing:
 * Three to five lines describing the CI/CD workflow
 * A screenshot of the successful pipeline or deployed website
 
-Add your screenshot here.
+[Screenshot](screenshots/Ass2LinkedInPost.png)
 
 ## LinkedIn Post URL
 
-[Paste your public LinkedIn post URL here]
+`https://www.linkedin.com/posts/shivamsharma-builds_devops-aws-azuredevops-share-7543559078724153344-GRCa/`
 
 > Do not expose AWS credentials, SSH private keys, passwords, PATs, or other sensitive information.
 
