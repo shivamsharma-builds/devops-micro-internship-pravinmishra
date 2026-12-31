@@ -339,8 +339,8 @@ Create the `epicbook` role to deploy the EpicBook application, connect it to the
 
 #### Screenshot 15 — `roles/epicbook/tasks/main.yml` showing application deployment tasks
 
-![app deployed task](app-deployed-task.png)
-![app deployed tasks](app-delpoyed-task2.png)
+![app deployed task](screenshots/app-deployed-task.png)
+![app deployed tasks](screenshots/app-delpoyed-task2.png)
 
 ---
 
